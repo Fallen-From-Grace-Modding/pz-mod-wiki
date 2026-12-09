@@ -1,0 +1,11 @@
+/* Game icons: keep the pixels sharp */
+img.icon { height: 40px; width: auto; vertical-align: middle; image-rendering: pixelated; }
+img.icon-lg { height: 64px; width: auto; vertical-align: middle; image-rendering: pixelated; }
+img.mod-thumb { width: 100%; max-width: 256px; border-radius: 4px; display: block; margin-bottom: .6em; }
+img.ui { image-rendering: pixelated; max-width: 100%; }
+.md-typeset table:not([class]) td:first-child img.icon { margin: 0; }
+/* Edge grade colours, the same as in the game */
+.g-dull { color: #B94C53; font-weight: 700; }
+.g-worn { color: #F0B54E; font-weight: 700; }
+.g-keen { color: #45AD91; font-weight: 700; }
+.g-razor { color: #70B9E9; font-weight: 700; }
