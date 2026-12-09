@@ -20,7 +20,7 @@ None of them needs another of my mods. Pick one:
 
     Sharpness overhaul for every blade: edge wear, blood, honing, regrinding and signature abilities.
 
-    Version 0.9.3 · Build 42.18.0+ · [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3847695235)
+    Version 0.10.0 · Build 42.18.0+ · [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3847695235)
 
 -   ![Spear Rework](assets/spear-rework/preview.png){ .mod-thumb }
     **[Spear Rework](spear-rework/index.md)**
