@@ -4,7 +4,10 @@
 Yes. Swords get their new max condition the first time the mod sees them. A full sword stays full; a damaged one keeps its condition points (8/13 becomes 8/20).
 
 **I updated and the numbers didn't change.**
-Sandbox values are stored per save and per server, so an existing world keeps the values it was started with. Change them in the sandbox options to get the current defaults (listed on the [Settings](settings.md) page).
+Sandbox values are stored per save and per server, so an existing world keeps the values it was started with. Change them in the sandbox options to get the current defaults (listed on the [Settings](settings.md) page). The wear values are the exception: 0.10.0 renamed them, so every world got the new ones.
+
+**How do I change how fast edges wear?**
+With the setup panel. It opens the first time you play a world, for you in single player and for the host or an admin on a server, and again from the blade panel: Details page, World setup. It has four sliders, Edge life, Sharp damage, Neglect and Blade lifespan, and each one tells you where vanilla sits. The same four values are at the top of the sandbox options.
 
 **Multiplayer?**
 Built for it: install it on the server and on every client. It hasn't been tested much in multiplayer yet, so reports are welcome.

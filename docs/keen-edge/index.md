@@ -53,4 +53,4 @@ Edge, best edge, signature, fresh hits, blood, what the next hone gives, conditi
 - [Signature abilities](signatures.md): the eleven abilities and their numbers
 - [Which blades](blades.md): what is covered, other mods
 - [Questions](faq.md)
-- [Settings](settings.md): all 78 sandbox options with their defaults
+- [Settings](settings.md): the setup panel's four values and all 82 sandbox options with their defaults

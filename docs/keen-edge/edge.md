@@ -4,17 +4,17 @@ All numbers are the defaults. Servers can change every one of them: see [Setting
 
 ## Swords and machetes
 
-In vanilla a sword rolls its edge and its condition at the same odds. Keen Edge splits them: the edge drops often, condition rarely.
+In vanilla a sword rolls its edge and its condition at the same odds. Keen Edge splits them and gives the blade more condition points, so an edge lasts about 10% longer than in vanilla and the blade itself much longer.
 
 | | Weapon | Max condition | Edge loses a point, 1 in | Condition loses a point, 1 in |
 | --- | --- | --- | --- | --- |
-| ![](../assets/icons/Item_Sword_Forged_02.png){ .icon } | Sword | 13 → **20** | 20 → **8** | 20 → **50** |
-| ![](../assets/icons/Item_Sword_Forged_Short.png){ .icon } | Short sword | 13 → **20** | 20 → **8** | 20 → **50** |
-| ![](../assets/icons/Item_Machete_Forged.png){ .icon } | Machete, forged machete | 13 → **20** | 25 → **9** | 25 → **56** |
-| ![](../assets/icons/Item_Katana.png){ .icon } | Katana | 10 → **15** | 15 → **7** | 15 → **44** |
-| ![](../assets/icons/Item_Sword_Crude.png){ .icon } | Crude and scrap blades | 10 → **15** | 5 to 15 → **5** | 5 to 15 → **31** |
+| ![](../assets/icons/Item_Sword_Forged_02.png){ .icon } | Sword | 13 → **20** | 20 → **14** | 20 → **50** |
+| ![](../assets/icons/Item_Sword_Forged_Short.png){ .icon } | Short sword | 13 → **20** | 20 → **14** | 20 → **50** |
+| ![](../assets/icons/Item_Machete_Forged.png){ .icon } | Machete, forged machete | 13 → **20** | 25 → **18** | 25 → **63** |
+| ![](../assets/icons/Item_Katana.png){ .icon } | Katana | 10 → **15** | 15 → **11** | 15 → **39** |
+| ![](../assets/icons/Item_Sword_Crude.png){ .icon } | Crude and scrap blades | 10 → **15** | 5 to 15 → **11** | 5 to 15 → **39** |
 
-Values are vanilla → Keen Edge, per hit. Each Long Blade level cuts wear by 2%, and Maintenance still adds to it as in vanilla.
+Values are vanilla → Keen Edge, per hit. An edge point is a smaller share of the edge than in vanilla, because the blade has more of them. Each Long Blade level cuts wear by 2%, and Maintenance still adds to it as in vanilla.
 
 ## Other blades
 
@@ -22,15 +22,15 @@ Other blades get their numbers from how well they are made, so a blade from anot
 
 | | Weapon | Vanilla | Keen Edge | Condition wears |
 | --- | --- | --- | --- | --- |
-| ![](../assets/icons/Item_KnifeChopping.png){ .icon } | Kitchen knife | 20 | **48** | 2.5× slower |
-| ![](../assets/icons/Item_HuntingKnife.png){ .icon } | Hunting knife | 150 | **90** | 2.5× slower |
-| ![](../assets/icons/Item_Cleaver.png){ .icon } | Meat cleaver | 150 | **90** | 2× slower |
-| ![](../assets/icons/Item_AxeHand.png){ .icon } | Hand axe | 150 | **90** | 1.5× slower |
-| ![](../assets/icons/Item_Axe.png){ .icon } | Axe | 455 | **273** | 1.5× slower |
-| ![](../assets/icons/Item_WoodAxe.png){ .icon } | Wood axe | 600 | **360** | 1.5× slower |
-| ![](../assets/icons/Item_Scythe_Forged.png){ .icon } | Hand scythe | 25 | **48** | 1.25× slower |
-| ![](../assets/icons/Item_Bat_Sawblade.png){ .icon } | Sawblade bat | 100 | **60** | 1.25× slower |
-| ![](../assets/icons/Item_Spear_Forged_02.png){ .icon } | Long spear (head) | 100 | **60** | unchanged |
+| ![](../assets/icons/Item_KnifeChopping.png){ .icon } | Kitchen knife | 20 | **82** | 2.5× slower |
+| ![](../assets/icons/Item_HuntingKnife.png){ .icon } | Hunting knife | 150 | **165** | 2.5× slower |
+| ![](../assets/icons/Item_Cleaver.png){ .icon } | Meat cleaver | 150 | **165** | 2× slower |
+| ![](../assets/icons/Item_AxeHand.png){ .icon } | Hand axe | 150 | **165** | 1.5× slower |
+| ![](../assets/icons/Item_Axe.png){ .icon } | Axe | 455 | **500** | 1.5× slower |
+| ![](../assets/icons/Item_WoodAxe.png){ .icon } | Wood axe | 600 | **660** | 1.5× slower |
+| ![](../assets/icons/Item_Scythe_Forged.png){ .icon } | Hand scythe | 25 | **82** | 1.25× slower |
+| ![](../assets/icons/Item_Bat_Sawblade.png){ .icon } | Sawblade bat | 100 | **110** | 1.25× slower |
+| ![](../assets/icons/Item_Spear_Forged_02.png){ .icon } | Long spear (head) | 100 | **110** | unchanged |
 
 The weapon's skill and Maintenance add hits. Cooking, butchering and chopping trees keep the game's own wear.
 
@@ -79,6 +79,7 @@ When the grade drops you get a short line over your head and a quiet sound. From
 
 At 85% edge and up:
 
+- +5% damage.
 - +10% crit chance.
 - Swords and machetes can kill the zombie in front of them in one hit: 0% at Long Blade 0, up to 25% at Long Blade 10.
 - The blade's [signature ability](signatures.md) works, if the blade is also clean.
