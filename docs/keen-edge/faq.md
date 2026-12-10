@@ -18,6 +18,9 @@ Covered, and it can be reground. It can't be honed, as it can't be sharpened in 
 **Weapons from other mods?**
 Covered when they have an edge. See [Which blades](blades.md).
 
+**Too much text over my head?**
+Untick **Keen Edge status messages** in Options, Mods. That hides the routine messages (grade when you draw, grade changes, blood, fresh edge, clean cuts, blade wiped). Messages that say something can't be done, the regrind result and the edge shown by the reload key still appear. It's your own setting, also on a server.
+
 **Why doesn't my reload key work with a blade?**
 With a blade in hand the reload key wipes and hones (see [Controls](index.md#controls)). The server can turn that off.
 
