@@ -40,7 +40,7 @@ Hold ++r++ with a whetstone or a file in your inventory. Quick and safe: it puts
 
 - Knives take half the time.
 - It costs no condition. It slowly wears the whetstone or file.
-- You can hone while walking. It stops if a zombie comes within 4 tiles.
+- You can hone while walking. It stops if a zombie comes within 4 tiles. Friendly people from NPC mods don't stop it.
 - Each hone gives 2 Maintenance XP.
 - The hone count starts over after a full sharpen or a regrind.
 - The katana can't be honed, as it can't be sharpened in vanilla. It can be reground.

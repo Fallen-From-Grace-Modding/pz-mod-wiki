@@ -24,5 +24,6 @@ The server can leave out each group above, all blades from other mods, or single
 
 - **Spear Rework** 0.2.0 or newer: spear heads get an edge to look after. With an older Spear Rework, spears are left to it.
 - **Survivor PDA** and NPC mods: supported when installed, nothing happens without them.
+- **Stay With Me**: your companion doesn't stop your honing, and a Razor edge's clean kill never lands on them.
 
 Each of these works without Keen Edge, and Keen Edge works without them.
